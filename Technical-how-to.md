@@ -1,6 +1,4 @@
-# How does the system work?
-
-## ClassValidation
+# ClassValidation
 
 A `ClassValidationProfile` gives the user the ability to define list of mappings.  Each mapping is defined by type T.  `CreateMap` returns a fluent `IMappingExpression<T>`.  It allows users to create two types of mappings.
 
