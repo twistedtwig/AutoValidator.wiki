@@ -2,4 +2,4 @@ Welcome to the AutoValidator wiki!
 
 ## How things work:
 
- - ClassValidation
+ - [ClassValidation](https://github.com/twistedtwig/AutoValidator/wiki/ClassValidation)
