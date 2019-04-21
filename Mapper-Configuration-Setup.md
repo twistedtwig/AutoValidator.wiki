@@ -18,3 +18,12 @@ var config = new MapperConfiguration(cfg =>
 });
 ```
 
+## How to use MappperConfiguration
+
+You have two options with the mapper configuration.
+
+1) Create Factory
+2) Create function that points to the creation of a Factory.
+
+
+
