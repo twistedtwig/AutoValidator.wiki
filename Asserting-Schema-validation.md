@@ -1,0 +1,1 @@
+todo write up validating a schema and asserting it is all good
