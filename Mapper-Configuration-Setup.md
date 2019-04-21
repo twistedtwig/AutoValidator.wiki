@@ -1,1 +1,20 @@
 todo write up MapperConfiguration and expressions setup
+
+
+# What is MapperConfiguration?
+
+`MapperConfiguration` is what you use to setup your model mappings.  This is only required if you want to use schema validation.  It allows you to define how your models should be checked to see if they are valid or not.
+
+## How do I set it up?
+
+The setup only needs to happen once in your application, (assuming you keep a reference to the configuration or factory to create validators later).
+
+You can create a `MapperConfigurationExpression` object and setup its values, then pass that to the `MapperConfiguration` or you can use the inline expression to define the expression in the `MapperConfiguration` constructor:
+
+```c#
+var config = new MapperConfiguration(cfg =>
+{
+  cfg.AddProfile<Profile2>();
+});
+```
+
