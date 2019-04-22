@@ -18,12 +18,23 @@ var config = new MapperConfiguration(cfg =>
 });
 ```
 
+## MapperConfigurationExpression options
+
+```#
+void AddProfile<TProfile>() where TProfile : IClassValidationProfile, new();
+void AddProfile(Type profileType);
+void AddProfiles(Assembly assemblyToScan);
+void AddProfiles(IEnumerable<Assembly> assembliesToScan);
+```
+
 ## How to use MappperConfiguration
 
 You have two options with the mapper configuration.
 
 1) Create Factory
 2) Create function that points to the creation of a Factory.
+
+At this point you can create a factory and use that to create your validators as required.
 
 
 
