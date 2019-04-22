@@ -20,7 +20,7 @@ var config = new MapperConfiguration(cfg =>
 
 ## MapperConfigurationExpression options
 
-```#
+```c#
 void AddProfile<TProfile>() where TProfile : IClassValidationProfile, new();
 void AddProfile(Type profileType);
 void AddProfiles(Assembly assemblyToScan);
