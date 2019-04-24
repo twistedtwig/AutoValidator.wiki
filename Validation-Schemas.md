@@ -1,5 +1,3 @@
- # Validation Schemas
-
 Schema validations are defined in Profiles (`ClassValidationProfile`).  A profile can contain one or more mappings for classes.  The following example defines two schemas, for `Model1` and `Model2`.
 
 ```c#
