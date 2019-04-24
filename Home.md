@@ -2,7 +2,7 @@ Welcome to the AutoValidator wiki!
 
 ## How things work:
 
- - [Basic Validator usage (non generic)](https://github.com/twistedtwig/AutoValidator/wiki/Validator-usage)
+ - [Basic Validator usage (non generic)](https://github.com/twistedtwig/AutoValidator/wiki/Basic-Validator-usage-(non-generic))
  - [Configuring and creating your factory](https://github.com/twistedtwig/AutoValidator/wiki/Mapper-Configuration-Setup)
  - [ClassValidation](https://github.com/twistedtwig/AutoValidator/wiki/ClassValidation)
  - [Schema validation](https://github.com/twistedtwig/AutoValidator/wiki/Validation-Schemas)
