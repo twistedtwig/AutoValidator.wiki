@@ -1,7 +1,17 @@
-todo write up MapperConfiguration and expressions setup
+# How to setup AutoValidator?
 
+Assuming Schema / class validation wants to be used the user will want to configure autoValidator before first use.
 
-# What is MapperConfiguration?
+```c#
+var validator = new AutoValidation(cfg =>
+{
+    cfg.AddProfile<Profile1>();
+});
+```
+
+`AutoValidation` takes an expression `MapperConfigurationExpression` which allows the user to define what profiles should be loaded into the factory.
+
+## What is MapperConfigurationExpression?
 
 `MapperConfiguration` is what you use to setup your model mappings.  This is only required if you want to use schema validation.  It allows you to define how your models should be checked to see if they are valid or not.
 
@@ -9,14 +19,7 @@ todo write up MapperConfiguration and expressions setup
 
 The setup only needs to happen once in your application, (assuming you keep a reference to the configuration or factory to create validators later).
 
-You can create a `MapperConfigurationExpression` object and setup its values, then pass that to the `MapperConfiguration` or you can use the inline expression to define the expression in the `MapperConfiguration` constructor:
-
-```c#
-var config = new MapperConfiguration(cfg =>
-{
-  cfg.AddProfile<Profile2>();
-});
-```
+You can create a `MapperConfigurationExpression` object and setup its values, then pass that to the `AutoValidation` or you can use the inline expression to define the expression in the `AutoValidation` constructor:
 
 ## MapperConfigurationExpression options
 
@@ -27,7 +30,7 @@ void AddProfiles(Assembly assemblyToScan);
 void AddProfiles(IEnumerable<Assembly> assembliesToScan);
 ```
 
-## How to use MappperConfiguration
+## How to use AutoValidation
 
 You have two options with the mapper configuration.
 
