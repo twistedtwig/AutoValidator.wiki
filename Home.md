@@ -8,5 +8,4 @@ Welcome to the AutoValidator wiki!
  - [Schema validation](https://github.com/twistedtwig/AutoValidator/wiki/Validation-Schemas)
  - [Asserting schema validation](https://github.com/twistedtwig/AutoValidator/wiki/Asserting-Schema-validation)
  - [suggestions on Dependency injection](https://github.com/twistedtwig/AutoValidator/wiki/Dependency-injection-suggestion)
- - [Generic Validator usage]()
  - [Validator Results](https://github.com/twistedtwig/AutoValidator/wiki/Validator-Results)
