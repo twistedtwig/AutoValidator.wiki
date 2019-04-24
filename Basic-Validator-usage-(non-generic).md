@@ -1,14 +1,3 @@
-how to validate stuff
-
-
-
-
-
-
-
-
-
-
 ## Simple validation
 
 The simplest way to validate is to call each validation method providing all the data required.
