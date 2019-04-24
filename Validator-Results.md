@@ -1,13 +1,9 @@
-todo what is the result object, how does it work, what will it return on success and error
+## ValidationResult
 
-
-
-##ValidationResult
-
-The result object has two proprties:
+The result object has two properties:
 
  * Boolean - Success
- * Dictionary<string, string> - Errors
+ * Dictionary<string, List<string>> - Errors
 
  An example error could be:
 
@@ -15,9 +11,9 @@ The result object has two proprties:
  {
 	success: false,
 	errors: {
-		{ 'email', 'invalid email'},
-		{ 'firstName', 'must not be null'},
-		{ 'age', 'Must be at least 18'}
+		{ 'email', {'invalid email'}},
+		{ 'firstName', {'must not be null'}},
+		{ 'age', { 'Must be at least 18', 'Must be less than 66' }}
 	}
  }
  ```
