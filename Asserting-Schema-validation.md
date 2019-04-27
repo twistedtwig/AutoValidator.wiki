@@ -1,4 +1,4 @@
-Once `AutoValidation` has been setup and configured with `MapperConfigurationExpression` (see for more details)[https://github.com/twistedtwig/AutoValidator/wiki/Mapper-Configuration-Setup].
+Once `AutoValidation` has been setup and configured with `ValidatorConfigurationExpression` (see for more details)[https://github.com/twistedtwig/AutoValidator/wiki/Mapper-Configuration-Setup].
 
 `AutoValidation` can assert if all profiles are correct, calling `AssertExpressionsAreValid()`;
 
