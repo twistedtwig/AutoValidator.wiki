@@ -9,19 +9,19 @@ var validator = new AutoValidation(cfg =>
 });
 ```
 
-`AutoValidation` takes an expression `MapperConfigurationExpression` which allows the user to define what profiles should be loaded into the factory.
+`AutoValidation` takes an expression `ValidatorConfigurationExpression` which allows the user to define what profiles should be loaded into the factory.
 
-## What is MapperConfigurationExpression?
+## What is ValidatorConfigurationExpression?
 
-`MapperConfiguration` is what you use to setup your model mappings.  This is only required if you want to use schema validation.  It allows you to define how your models should be checked to see if they are valid or not.
+`ValidatorConfigurationExpression` is what you use to setup your model mappings.  This is only required if you want to use schema validation.  It allows you to define how your models should be checked to see if they are valid or not.
 
 ## How do I set it up?
 
 The setup only needs to happen once in your application, (assuming you keep a reference to the configuration or factory to create validators later).
 
-You can create a `MapperConfigurationExpression` object and setup its values, then pass that to the `AutoValidation` or you can use the inline expression to define the expression in the `AutoValidation` constructor:
+You can create a `ValidatorConfigurationExpression` object and setup its values, then pass that to the `AutoValidation` or you can use the inline expression to define the expression in the `AutoValidation` constructor:
 
-## MapperConfigurationExpression options
+## ValidatorConfigurationExpression options
 
 ```c#
 void AddProfile<TProfile>() where TProfile : IClassValidationProfile, new();
@@ -32,7 +32,7 @@ void AddProfiles(IEnumerable<Assembly> assembliesToScan);
 
 ## How to use AutoValidation
 
-You have two options with the mapper configuration.
+You have two options with the main AutoValidation entity.
 
 1) Create Factory
 2) Create function that points to the creation of a Factory.
